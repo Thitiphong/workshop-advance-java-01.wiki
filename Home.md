@@ -6,3 +6,12 @@
 1. public CircularBuffer Write(data char[]) 
 1. public CircularBuffer Remove(int size)
 
+
+* User
+  + create()
+  + create(int size)
+  + write(String input)
+  + read()
+* Developer
+  + writePointer
+  + readPointer
