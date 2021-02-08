@@ -3,6 +3,6 @@
 # Methods or Functions ?
 1. CircularBuffer(int size)
 1. Read(size) char[]
-1. Add(data char[])
+1. Add(data char[]) 
 1. Remove(int size)
 
